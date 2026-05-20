@@ -1,0 +1,97 @@
+/* CONTAINER WITH GLASS EFFECT */
+.user-page {
+    padding: 80px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 80vh;
+}
+
+.form-container {
+    background: rgba(0, 0, 0, 0.7);
+    /* Dark transparent background */
+    backdrop-filter: blur(15px);
+    /* Glass blur effect */
+    padding: 40px;
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    width: 100%;
+    max-width: 450px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+    color: white;
+}
+
+/* TITLE */
+.form-container h2 {
+    color: #00e5ff;
+    /* Neon blue color */
+    margin-bottom: 30px;
+    text-align: center;
+    font-size: 28px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+}
+
+/* INPUT GROUPS */
+.input-group {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.input-group label {
+    margin-bottom: 8px;
+    font-size: 14px;
+    color: #00e5ff;
+    /* Labels in neon blue */
+    font-weight: 500;
+}
+
+.input-group input {
+    padding: 12px 15px;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    background: rgba(255, 255, 255, 0.07);
+    color: white;
+    font-size: 16px;
+    transition: 0.3s all ease;
+    outline: none;
+}
+
+/* INPUT FOCUS EFFECT */
+.input-group input:focus {
+    border-color: #00e5ff;
+    background: rgba(255, 255, 255, 0.15);
+    box-shadow: 0 0 10px rgba(0, 229, 255, 0.3);
+}
+
+/* PLACEHOLDER COLOR */
+.input-group input::placeholder {
+    color: rgba(255, 255, 255, 0.4);
+}
+
+/* SUBMIT BUTTON */
+.submit-btn {
+    width: 100%;
+    padding: 14px;
+    background: linear-gradient(45deg, #00e5ff, #0091ea);
+    color: #000;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 10px;
+}
+
+.submit-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 20px rgba(0, 229, 255, 0.6);
+    background: linear-gradient(45deg, #00f2ff, #00b0ff);
+}
+
+.submit-btn:active {
+    transform: translateY(0);
+}

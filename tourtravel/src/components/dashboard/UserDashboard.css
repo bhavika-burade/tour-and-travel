@@ -1,0 +1,330 @@
+.dashboard {
+
+    min-height: 100vh;
+
+    background-image: url("https://images.unsplash.com/photo-1469854523086-cc02fe5d8800");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    position: relative;
+
+    font-family: "Segoe UI", sans-serif;
+
+}
+
+/* dark overlay */
+
+.dashboard::before {
+
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0, 0, 0, 0.55);
+
+    z-index: 0;
+
+}
+
+/* hero section */
+
+.hero-section {
+
+    height: 400px;
+
+    background-image: url("https://images.unsplash.com/photo-1501785888041-af3ef285b470");
+
+    background-size: cover;
+
+    background-position: center;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 10px;
+
+    margin: 20px;
+
+    position: relative;
+
+    overflow: hidden;
+
+}
+
+.hero-overlay {
+    background: rgba(0, 0, 0, 0.5);
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.hero-overlay {
+    background: rgba(0, 0, 0, 0.5);
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.hero-overlay p {
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.hero-btn {
+    padding: 12px 30px;
+    font-size: 18px;
+    border: none;
+    background: #ff7b00;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background: #e66a00;
+    transform: scale(1.05);
+}
+
+.hero-section h1 {
+
+    font-size: 55px;
+
+    font-weight: 700;
+
+    margin-bottom: 10px;
+
+    letter-spacing: 1px;
+
+}
+
+.hero-section p {
+
+    font-size: 20px;
+
+    opacity: 0.9;
+
+}
+
+/* destination cards */
+
+.destination-section {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 30px;
+
+    margin-top: 40px;
+
+    flex-wrap: wrap;
+
+    position: relative;
+
+    z-index: 1;
+
+}
+
+.destination-card {
+
+    width: 260px;
+
+    border-radius: 14px;
+
+    overflow: hidden;
+
+    cursor: pointer;
+
+    transition: 0.4s;
+
+    background: rgba(255, 255, 255, 0.95);
+
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+
+}
+
+.destination-card img {
+
+    width: 100%;
+
+    height: 180px;
+
+    object-fit: cover;
+
+}
+
+.destination-card h3 {
+
+    padding: 18px;
+
+    text-align: center;
+
+    color: #333;
+
+    font-size: 20px;
+
+}
+
+.destination-card:hover {
+
+    transform: translateY(-8px) scale(1.03);
+
+}
+
+/* buttons */
+
+.dashboard-buttons {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 20px;
+
+    flex-wrap: wrap;
+
+    margin-top: 40px;
+
+    position: relative;
+
+    z-index: 1;
+
+}
+
+.dashboard-buttons button {
+
+    padding: 14px 30px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    font-size: 16px;
+
+    cursor: pointer;
+
+    background: linear-gradient(45deg, #ff7b00, #ff9500);
+
+    color: white;
+
+    font-weight: 600;
+
+    transition: 0.3s;
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+
+}
+
+.dashboard-buttons button:hover {
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+
+}
+
+/* highlight section */
+
+.highlight-section {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 30px;
+
+    margin-top: 50px;
+
+    flex-wrap: wrap;
+
+    position: relative;
+
+    z-index: 1;
+
+}
+
+.highlight-card {
+
+    backdrop-filter: blur(10px);
+
+    background: rgba(255, 255, 255, 0.15);
+
+    border: 1px solid rgba(255, 255, 255, 0.3);
+
+    padding: 25px;
+
+    border-radius: 12px;
+
+    width: 210px;
+
+    text-align: center;
+
+    font-size: 18px;
+
+    font-weight: 600;
+
+    color: white;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+}
+
+.highlight-card:hover {
+
+    transform: scale(1.08);
+
+    background: rgba(255, 255, 255, 0.25);
+
+}
+
+/* content section */
+
+.dashboard-content {
+
+    margin-top: 50px;
+
+    background: white;
+
+    color: black;
+
+    padding: 30px;
+
+    border-radius: 12px;
+
+    width: 85%;
+
+    margin-left: auto;
+
+    margin-right: auto;
+
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+
+    position: relative;
+
+    z-index: 1;
+
+}

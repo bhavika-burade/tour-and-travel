@@ -1,0 +1,134 @@
+/* Container with Glassmorphism */
+.user-page {
+    padding: 60px 40px;
+    display: flex;
+    justify-content: center;
+}
+
+.form-container {
+    background: rgba(0, 0, 0, 0.65);
+    backdrop-filter: blur(15px);
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    width: 100%;
+    max-width: 500px;
+    color: white;
+}
+
+.form-container h2 {
+    color: #00e5ff;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+/* Input Styling - Fixes the "Inactivity" look */
+.input-group {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.input-group label {
+    margin-bottom: 8px;
+    font-size: 14px;
+    color: #ccc;
+}
+
+.input-group input {
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    background: rgba(255, 255, 255, 0.05);
+    color: white;
+    font-size: 16px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.input-group input:focus {
+    border-color: #00e5ff;
+    background: rgba(255, 255, 255, 0.1);
+}
+
+/* Buttons */
+.submit-btn {
+    width: 100%;
+    padding: 12px;
+    background: #00e5ff;
+    color: #000;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.submit-btn:hover {
+    background: #00b2cc;
+    transform: translateY(-2px);
+}
+
+.cancel-btn {
+    margin-top: 10px;
+    background: transparent;
+    color: #ef5350;
+    border: 1px solid #ef5350;
+    width: 100%;
+}
+
+
+/* "Show Booking List" button sathi specific class */
+.toggle-list-btn {
+    position: relative;
+    /* Kinva 'fixed' jar tila tithech thevayche asel */
+    z-index: 1000;
+    /* Saglyat varti aananyasathi */
+    cursor: pointer !important;
+    pointer-events: auto !important;
+    padding: 10px 15px;
+    margin: 10px;
+    background-color: #00e5ff;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.form-overlay {
+    pointer-events: none;
+    z-index: 1;
+}
+
+.form-box {
+    pointer-events: auto;
+    /* form clickable राहील */
+}
+
+/* WRAPPER (overlay type but light) */
+.booking-form-wrapper {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgba(0, 0, 0, 0.6);
+    z-index: 5;
+}
+
+/* FORM BOX */
+.form-container {
+    width: 350px;
+    background: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(8px);
+    padding: 20px;
+    border-radius: 10px;
+    color: white;
+}
+
+.booking-form-wrapper {
+    pointer-events: none;
+}
+
+.form-container {
+    pointer-events: auto;
+}

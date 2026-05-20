@@ -1,0 +1,75 @@
+/* PAGE WRAPPER */
+.user-page {
+    padding: 100px 40px 40px;
+    color: white;
+}
+
+/* TITLE */
+.user-page h2 {
+    margin-bottom: 20px;
+    font-size: 28px;
+    font-weight: 600;
+}
+
+/* TABLE */
+.user-page table {
+    width: 100%;
+    border-collapse: collapse;
+    background: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(10px);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* HEADER */
+.user-page th {
+    padding: 15px;
+    text-align: left;
+    background: rgba(0, 0, 0, 0.9);
+    color: #00e5ff;
+    font-size: 16px;
+    letter-spacing: 0.5px;
+}
+
+/* ROW */
+.user-page td {
+    padding: 14px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    font-size: 15px;
+}
+
+/* ROW HOVER */
+.user-page tr:hover {
+    background: rgba(255, 255, 255, 0.08);
+    transition: 0.3s;
+}
+
+/* ACTION BUTTONS */
+.user-page button {
+    padding: 6px 14px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-weight: 500;
+    margin-right: 8px;
+}
+
+/* EDIT BUTTON */
+.user-page button:first-child {
+    background: #42a5f5;
+    color: white;
+}
+
+.user-page button:first-child:hover {
+    background: #1e88e5;
+}
+
+/* DELETE BUTTON */
+.user-page button:last-child {
+    background: #ef5350;
+    color: white;
+}
+
+.user-page button:last-child:hover {
+    background: #d32f2f;
+}
